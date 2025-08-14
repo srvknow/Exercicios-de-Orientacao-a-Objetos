@@ -15,3 +15,5 @@ class SensorTemperatura:
 E = SensorTemperatura('Campinas',[18,20])
 E.registra_temperatura(23)
 E.calcula_media()
+
+# Teste
